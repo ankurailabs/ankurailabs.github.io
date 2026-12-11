@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vandana.app",
+      "sha256_cert_fingerprints": [
+        "AA:D2:48:25:03:7A:10:CB:AA:50:C6:F9:AE:BF:57:38:21:72:64:F4:0F:6C:CB:1D:EF:78:59:D8:02:40:A0:CA",
+        "E9:9E:83:FB:00:BB:5E:E1:CF:F1:EF:BD:A2:9C:C8:22:37:80:D6:6E:F7:F4:3A:6D:8B:38:9E:87:D6:B5:2D:86"
+      ]
+    }
+  }
+]
